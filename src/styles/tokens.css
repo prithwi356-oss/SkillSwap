@@ -1,0 +1,51 @@
+:root {
+  --font-display: 'Bricolage Grotesque', 'Space Grotesk', sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  --radius-card: 14px;
+  --radius-input: 10px;
+  --radius-pill: 999px;
+
+  --max-width: 1200px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Default Theme: Sky (cream + sky blue + sunshine yellow + coral) */
+[data-theme='sky'] {
+  --bg: #FFF8EC;
+  --bg-soft: #DDF1FF;
+  --surface: #FFFFFF;
+  --ink: #101B3D;
+  --ink-muted: #4A5578;
+  --primary: #4DB8FF;
+  --primary-soft: #DDF1FF;
+  --accent: #FFC93C;
+  --pop: #FF6B5E;
+  --success: #1F9D6B;
+  --success-soft: #DFF5EC;
+  --warning: #B87400;
+  --warning-soft: #FFF1CC;
+  --danger: #D64545;
+  --danger-soft: #FDE5E5;
+  --muted-bg: #ECE7DC;
+}
+
+/* Optional Theme: Night */
+[data-theme='night'] {
+  --bg: #0E1330;
+  --bg-soft: #171E45;
+  --surface: #171E45;
+  --ink: #F4F1EA;
+  --ink-muted: #B6BBD6;
+  --primary: #4DB8FF;
+  --primary-soft: rgba(77, 184, 255, 0.18);
+  --accent: #FFC93C;
+  --pop: #FF6B5E;
+  --success: #34D399;
+  --success-soft: rgba(52, 211, 153, 0.16);
+  --warning: #FFC93C;
+  --warning-soft: rgba(255, 201, 60, 0.16);
+  --danger: #FF6B5E;
+  --danger-soft: rgba(255, 107, 94, 0.16);
+  --muted-bg: #232C5C;
+}
